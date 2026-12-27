@@ -1,0 +1,43 @@
+[package]
+name = "voice-cleaner"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-only"
+repository = "https://github.com/Donmanouche/Clarity"
+description = "Removes background noise and room echo from voice recordings"
+
+# One library for the window program and for the plugins (VST3 and CLAP).
+[lib]
+name = "voice_cleaner"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+# The plugin framework needs exactly this egui version.
+eframe = { version = "0.37", default-features = false, features = ["default_fonts", "glow", "wayland", "x11"] }
+cpal = "0.16"
+symphonia = { version = "0.5", features = ["all"] }
+hound = "3.5"
+realfft = "3.5"
+rfd = "0.15"
+roxmltree = "0.20"
+base64 = "0.22"
+zip = { version = "2", default-features = false, features = ["deflate"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+png = "0.17"
+rtrb = "0.3"
+nice-plug = { git = "https://codeberg.org/RustAudio/nice-plug", rev = "6a802754e093287357f9931a9cc8a51c33cafcee", default-features = false, features = ["editor", "vst3"] }
+nice-plug-egui = { git = "https://codeberg.org/RustAudio/nice-plug", rev = "6a802754e093287357f9931a9cc8a51c33cafcee" }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+libc = "0.2"
+
+# The sound engine must keep up with playback, so even everyday builds are optimised.
+[profile.dev]
+opt-level = 3
+debug = false
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+strip = "symbols"

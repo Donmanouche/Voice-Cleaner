@@ -1,0 +1,7 @@
+/target/
+/dist/
+# Third-party files and local paths: never part of this repository
+/library.txt
+*.zip
+*.nnw
+*.dll
