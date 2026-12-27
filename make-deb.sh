@@ -14,7 +14,7 @@ install -D -m 644 "dist/Voice Cleaner.clap" "$root/usr/lib/clap/Voice Cleaner.cl
 install -D -m 644 "$so" "$root/usr/lib/vst3/Voice Cleaner.vst3/Contents/x86_64-linux/Voice Cleaner.so"
 install -D -m 644 README.md "$root/usr/share/doc/$name/README.md"
 cat > "$root/usr/share/doc/$name/copyright" <<C
-Voice Cleaner, https://github.com/Donmanouche/Clarity
+Voice Cleaner, https://github.com/Donmanouche/Voice-Cleaner
 Copyright (C) 2026 Donmanouche
 License: GPL-3.0-only. The full text is in /usr/share/common-licenses/GPL-3.
 C
@@ -31,7 +31,7 @@ Depends: libc6 (>= $glibc), libgcc-s1, libasound2t64 | libasound2, libgl1, libeg
 Recommends: xdg-desktop-portal
 Installed-Size: $(du -sk "$root/usr" | cut -f1)
 Maintainer: Donmanouche <107601402+Donmanouche@users.noreply.github.com>
-Homepage: https://github.com/Donmanouche/Clarity
+Homepage: https://github.com/Donmanouche/Voice-Cleaner
 Description: Voice Cleaner, noise and room echo removal (VST3 and CLAP)
  Removes background noise and room echo from voices inside a music program.
  .

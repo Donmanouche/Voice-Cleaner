@@ -36,7 +36,7 @@ The two parts run in a row: echo first, then noise.
 
 ## Install
 
-Download the files from the [v0.1 release](https://github.com/Donmanouche/Clarity/releases/tag/v0.1). They are built for
+Download the files from the [v0.1 release](https://github.com/Donmanouche/Voice-Cleaner/releases/tag/v0.1). They are built for
 64-bit x86 on Ubuntu 24.04, and need glibc 2.39 or newer.
 
 **Plugins, Debian / Ubuntu package** (installs VST3 and CLAP for all users):

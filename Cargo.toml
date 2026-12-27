@@ -3,7 +3,7 @@ name = "voice-cleaner"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-only"
-repository = "https://github.com/Donmanouche/Clarity"
+repository = "https://github.com/Donmanouche/Voice-Cleaner"
 description = "Removes background noise and room echo from voice recordings"
 
 # One library for the window program and for the plugins (VST3 and CLAP).
